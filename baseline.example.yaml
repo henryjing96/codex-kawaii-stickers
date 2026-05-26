@@ -1,0 +1,35 @@
+# Recommended/tested baseline for this repository.
+# Copy this file to baseline.local.yaml and fill in your local values.
+# baseline.local.yaml is intentionally ignored by git.
+
+codex:
+  app: "Codex Desktop"
+  version: "fill in your tested Codex version"
+  required_features:
+    - local_skills
+    - imagegen
+    - worker_agents
+
+runtime:
+  python: ">=3.10"
+  dependencies_file: "requirements.txt"
+
+tested:
+  os:
+    name: "macOS"
+    version: "fill in your tested macOS version"
+  python_version: "fill in your tested Python version"
+
+fonts:
+  env:
+    font_path: "STICKERS_KAWAII_FONT"
+    font_index: "STICKERS_KAWAII_FONT_INDEX"
+  recommended:
+    - "Chinese handwritten font"
+    - "Chinese rounded font"
+  fallback_behavior: "Scripts try common macOS/Linux CJK fonts if env vars are not set."
+
+outputs:
+  atlas: "final/spritesheet.webp"
+  gifs: "qa/stickers/*.gif"
+  preview: "qa/stickers-preview.png"

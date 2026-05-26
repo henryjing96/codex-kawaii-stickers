@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated runs and image outputs can contain private reference images.
+output/
+generated_images/
+*.log
+
+# Local test artifacts.
+tmp/
+dist/
+baseline.local.yaml
